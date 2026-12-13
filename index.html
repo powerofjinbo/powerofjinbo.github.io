@@ -540,48 +540,51 @@
                 </p>
                 <p>
                     In summer 2026, I was a SURF fellow at Caltech with Profs. Bertrand Echenard and David Hitlin, where I designed
-                    and simulated a muon-beam missing-momentum experiment to search for light dark matter. I currently work with
-                    Prof. Christoph Paus at MIT on the projected precision of Higgs-boson measurements at the proposed FCC-ee
-                    collider, and with Prof. Daniel Whiteson at UCI I co-developed a time-dependent resonance search for
-                    new physics at the LHC, now under review at <em>Physical Review D</em>.
+                    and simulated a muon-beam missing-momentum experiment to search for light dark matter. For my honors
+                    thesis with Prof. Andre Frankenthal at UCI, I built Canto, a graph-neural-network tracker for displaced
+                    particles. With Prof. Christoph Paus and Dr. Jan Eysermans at MIT, I led a study of the projected precision
+                    of Higgs-boson measurements at the proposed FCC-ee collider, and with Prof. Daniel Whiteson at UCI I
+                    co-developed a time-dependent resonance search for new physics at the LHC, now under review at
+                    <em>Physical Review D</em>.
                 </p>
                 <p>
                     Earlier in my undergraduate career, I worked in observational astronomy with Prof. Asantha Cooray, analyzing
                     Herschel-selected dusty star-forming galaxies with ALMA and Spitzer data, and in nanophotonics with
                     Prof. Howard Lee, fabricating gate-tunable 2D ITO epsilon-near-zero materials. Outside research, I serve as a
-                    Learning Assistant for upper-division classical mechanics and electromagnetism, and as webmaster of the
+                    Learning Assistant for introductory physics, and as webmaster of the
                     Society of Physics Students at UCI.
                 </p>
             </div>
 
             <h2 class="subsection-title">Education</h2>
             <p>
-                <strong>B.S. in Physics</strong>, University of California, Irvine &mdash; expected June 2027 &middot; GPA 3.81/4.00<br>
-                <span class="edu-detail">Dean's Honor List, six quarters. Graduate coursework: quantum field theory, quantum mechanics,
-                group theory, and machine learning &amp; statistics.</span>
+                <strong>B.S. in Physics with Honors</strong>, University of California, Irvine &mdash; expected June 2027 &middot; GPA 3.81/4.00<br>
+                <span class="edu-detail">Graduate coursework: Quantum Field Theory, Group Theory, Machine Learning &amp; Statistics.</span>
             </p>
 
             <h2 class="subsection-title">Honors &amp; Awards</h2>
             <ul class="honors-list">
-                <li>Caltech Summer Undergraduate Research Fellowship (SURF), 2026</li>
-                <li>UCI Undergraduate Research Opportunities Program (UROP) Award, two consecutive years (2024, 2025)</li>
+                <li>Caltech Summer Undergraduate Research Fellowship (SURF), 2026 ($8,110)</li>
+                <li>UCI Undergraduate Research Opportunities Program (UROP) Award, 2024 and 2025</li>
                 <li>Dean's Honor List, University of California, Irvine &mdash; six quarters (2024&ndash;2026)</li>
             </ul>
 
             <h2 class="subsection-title">Technical Skills</h2>
             <ul class="honors-list">
-                <li><strong>HEP simulation &amp; analysis:</strong> Geant4, MadGraph5, Pythia8, Delphes, FCCAnalyses, ROOT (PyROOT, RDataFrame), pyhf</li>
-                <li><strong>Machine learning:</strong> PyTorch, XGBoost, graph neural networks, transformers, weakly supervised anomaly detection (CATHODE)</li>
-                <li><strong>Programming &amp; computing:</strong> Python, C++, NumPy/Pandas, Slurm-based HPC, Git</li>
+                <li><strong>HEP simulation &amp; analysis:</strong> Geant4, ACTS, MadGraph5, Pythia8, Delphes, FCCAnalyses, ROOT/RDataFrame, pyhf</li>
+                <li><strong>Machine learning:</strong> PyTorch, XGBoost, GNN tracking (Exa.TrkX), transformers, anomaly detection (CATHODE)</li>
+                <li><strong>Programming &amp; HPC:</strong> Python, C++, NumPy/Pandas, Slurm-based HPC (CPU and GPU), Git</li>
                 <li><strong>Languages:</strong> Chinese (native), English (professional)</li>
             </ul>
 
             <h2 class="subsection-title">Teaching &amp; Leadership</h2>
             <ul class="honors-list">
-                <li><strong>Learning Assistant</strong>, Classical Mechanics and Electromagnetism, UCI Department of Physics and Astronomy (Jan. 2025 &ndash; Present) &mdash;
-                    lead weekly discussion and laboratory sections for upper-division mechanics and electromagnetism.</li>
-                <li><strong>Webmaster</strong>, Society of Physics Students at UCI, executive board (2026 &ndash; 2027) &mdash;
-                    maintain the chapter website and publish events, resources, and outreach materials.</li>
+                <li><strong>Learning Assistant</strong>, Introductory Physics, UCI Department of Physics and Astronomy (Jan. 2025 &ndash; Present) &mdash;
+                    Physics 7C and 7LC (Classical Physics and its laboratory) and Physics 3A, 3C (Basic Physics I, III), over six
+                    quarters. Lead weekly discussion sections, and in the laboratory course coach students in experimental
+                    design and uncertainty analysis.</li>
+                <li><strong>Webmaster</strong>, <a href="https://sites.uci.edu/spsuci/" target="_blank" rel="noopener noreferrer">Society of Physics Students at UCI</a>, Executive Board (2026 &ndash; Present) &mdash;
+                    design and maintain the chapter website and keep its photos up to date; manage the chapter's Discord server.</li>
             </ul>
 
             <a href="Jinbo_Zhang_CV.pdf" target="_blank" rel="noopener noreferrer" class="cv-link">
@@ -610,16 +613,19 @@
                     <div class="research-title">Canto: GNN Tracking of Displaced Particles &middot; Honors Thesis</div>
                     <div class="research-meta">UC Irvine &middot; Prof. Andre Frankenthal &middot; Jul. 2026 &ndash; Present</div>
                     <p class="research-desc">
-                        Graph-neural-network trackers trained on Standard Model events lose the displaced tracks produced by
-                        long-lived particles. I traced the loss through each stage of the Exa.TrkX pipeline and built Canto,
-                        which rebuilds every stage on the helix geometry of a track: a learned helix-triplet graph, a new edge
-                        classifier, and a Mutex-Watershed track builder with learned merging. Trained only on t&#772;t events,
-                        Canto finds 99.1% of displaced heavy-neutral-lepton daughters, more than a baseline trained on the signal
-                        itself, at a lower fake rate. A preregistered study on particles simulated after the design freeze, and
-                        with 200 pileup collisions, confirms the result.
+                        A graph-neural-network tracker trained on Standard Model events loses the displaced tracks produced by
+                        long-lived particles. I showed where and why: in the Exa.TrkX pipeline, the graph lacks true edges of the
+                        most displaced tracks, the edge classifier scores an edge by where its track starts and not by its shape,
+                        and the track builder merges or splits a track on a single wrong edge. Canto rebuilds each step on the
+                        helix shape of a track: triplet edges added to the graph, an edge classifier that reads hit triplets and
+                        is trained on tracks with their inner hits removed, and a mutex-watershed track builder with learned
+                        merging. Trained only on t&#772;t events, it finds 98.8% of the displaced muons from heavy-neutral-lepton
+                        decays, against 89.8% for the standard tracker, at about one third the fake rate. Three comparisons and
+                        their pass criteria were fixed before the first use of the test sets, and all three are met. Tests with
+                        pileup are in progress.
                     </p>
                     <p class="research-links">
-                        <span class="link-pending">Manuscript in final polishing for submission to Physical Review D</span>
+                        <a href="https://doi.org/10.5281/zenodo.25145740" target="_blank" rel="noopener noreferrer">Preprint (Zenodo)</a> &middot; <span class="link-pending">submitted to arXiv (hep-ex), Dec. 2026</span>
                     </p>
                 </li>
 
@@ -632,10 +638,12 @@
                         design, I replaced the passive target with a 40-layer active LYSO target, closed it in azimuth with a side
                         hadronic calorimeter, and followed 10<sup>8</sup> simulated 5&nbsp;GeV/<i>c</i> muons through the full veto
                         chain. Three target-level cuts reach a background acceptance of 1.2&times;10<sup>&minus;4</sup> at 92.7%
-                        signal efficiency; a graph neural network over the 625 readout channels then leaves a mean of 1.6
-                        background events at 90% signal efficiency, and none in four of five trainings at a tightened working
-                        point. The hardest survivors are muon&ndash;nuclear interactions with energetic neutrons, which the
-                        delayed timing of their calorimeter deposits removes.
+                        signal efficiency. A 625-node graph neural network that reads the energy, position and time of each
+                        deposit then leaves, on a held-out benchmark of 5&times;10<sup>7</sup> muons, a mean of 1.6 background
+                        events at 90% signal efficiency (5.6 without timing) and zero background in four of five trainings at 70%
+                        signal efficiency. The hardest events that remain are muon&ndash;nuclear interactions that send energetic
+                        neutrons into the calorimeters, where they deposit their energy late; the timing gain holds under 50&nbsp;ns
+                        of time smearing.
                     </p>
                     <figure class="research-figure">
                         <img src="figures/muon_setup.png" alt="Side and transverse views of the simulated muon missing-momentum detector: active LYSO target, ECal, side and downstream hadronic calorimeters" loading="lazy">
@@ -644,7 +652,7 @@
                     <p class="research-contrib">
                         <strong>My contribution:</strong> designed the detector concept and wrote the full Geant4 simulation,
                         ran the 10<sup>8</sup>-event background campaign on a Slurm cluster, built the cut-based selection and
-                        the GNN classifier with its preregistered validation protocol, and wrote the manuscript. Invited talk at
+                        the GNN classifier, and wrote the manuscript. Invited talk at
                         the LDMX Collaboration meeting, October 2026.
                     </p>
                     <p class="research-links">
@@ -654,7 +662,7 @@
 
                 <li class="research-item">
                     <div class="research-title">Precision Higgs Physics at FCC-ee: &sigma;(ZH) &times; B(H &rarr; WW<sup>*</sup>)</div>
-                    <div class="research-meta">MIT &middot; Prof. Christoph Paus &middot; Jan. 2026 &ndash; Sep. 2026</div>
+                    <div class="research-meta">MIT &middot; Prof. Christoph Paus; with Dr. Jan Eysermans &middot; 2026 (6 months)</div>
                     <p class="research-desc">
                         A projected measurement of &sigma;(ZH)&nbsp;&times;&nbsp;B(H&nbsp;&rarr;&nbsp;WW<sup>*</sup>) in the
                         semileptonic final state at the proposed FCC-ee collider (&radic;s&nbsp;=&nbsp;240&nbsp;GeV,
@@ -663,8 +671,8 @@
                         separates the two topologies event by event, and the analysis is built around these two categories.
                         Jets are paired with a Z-priority algorithm that anchors on the on-shell Z, a boosted decision tree is
                         trained in each category, and a simultaneous profile-likelihood fit yields an expected precision of
-                        &delta;&mu;/&mu;&nbsp;=&nbsp;0.545% on the signal strength, compared with 1.48% for the published
-                        fully hadronic analysis of the same decay.
+                        &delta;&mu;/&mu;&nbsp;=&nbsp;0.545% on the signal strength before shape systematics, against 1.48% for
+                        the published fully hadronic analysis under similar assumptions.
                     </p>
                     <figure class="research-figure">
                         <img src="figures/fcc_boson_masses.png" alt="Reconstructed Z, hadronic W, leptonic W and Higgs candidate masses for signal and WW background after Z-priority pairing" loading="lazy">
@@ -672,12 +680,14 @@
                     </figure>
                     <p class="research-contrib">
                         <strong>My contribution:</strong> conceived and led the analysis end to end in FCCAnalyses &mdash; event
-                        selection over 32 simulated processes, the leptonic-W-mass categorization, the Z-priority jet pairing,
-                        the per-category classifiers, and the pyhf statistical model with its closure and stability tests &mdash;
-                        and wrote the manuscript.
+                        selection over more than 10<sup>9</sup> simulated events in 32 samples, the leptonic-W-mass categorization
+                        (purities 95% and 98%), the Z-priority jet pairing, one XGBoost classifier per category, and the pyhf
+                        statistical model, validated with likelihood scans, an independent implementation, and selection-edge
+                        scans &mdash; and wrote the manuscript.
                     </p>
                     <p class="research-links">
-                        <a href="https://drive.google.com/file/d/16t_pIqIB8n1sgrCMLP1COLVQ6ccdigjR/view?usp=sharing" target="_blank" rel="noopener noreferrer">PDF</a>
+                        <a href="https://drive.google.com/file/d/16t_pIqIB8n1sgrCMLP1COLVQ6ccdigjR/view?usp=sharing" target="_blank" rel="noopener noreferrer">PDF</a> &middot;
+                        <a href="https://github.com/powerofjinbo/fcc-ee-qqlvqq" target="_blank" rel="noopener noreferrer">Analysis code</a>
                     </p>
                 </li>
 
@@ -685,17 +695,19 @@
                     <div class="research-title">Time-Dependent Searches for New Physics at the LHC</div>
                     <div class="research-meta">UC Irvine &middot; Prof. Daniel Whiteson &middot; May 2025 &ndash; May 2026</div>
                     <p class="research-desc">
-                        Co-developed a new resonance-search paradigm that adds event time as an analysis dimension, opening
-                        sensitivity to temporally modulated signals that conventional mass-only searches cannot see. We extended
-                        CATHODE weakly supervised anomaly detection from one to two dimensions, learning background distributions
-                        jointly in invariant-mass and time sidebands for fully data-driven searches. I built the complete
-                        simulation-to-limits pipeline (MadGraph5, Pythia8, Delphes, classifier training, sideband-closure
-                        diagnostics, expected upper limits) and produced the sensitivity comparisons between mass-only and
-                        mass-plus-time strategies that underpin the paper, now under review at <em>Physical Review D</em>.
+                        Co-developed a resonance search that uses the time of each event as an extra analysis dimension. For a
+                        signal that oscillates in time, it is up to twice as sensitive as a search that ignores time. We adapted
+                        the CATHODE weakly supervised anomaly detection method to time: given a bank of Fourier time features,
+                        the classifier learns an oscillating signal without being told its period or phase, and the sideband
+                        background estimate extends from invariant mass alone to mass and time. I built the pipeline from
+                        simulation to limits (MadGraph5, Pythia8, Delphes, classifier training, sideband-closure checks, expected
+                        limits) and produced the paper's comparisons of mass-only and mass-plus-time sensitivity. The paper is now
+                        under review at <em>Physical Review D</em>.
                     </p>
                     <p class="research-links">
                         <a href="https://arxiv.org/abs/2605.11071" target="_blank" rel="noopener noreferrer">arXiv:2605.11071</a> &middot;
-                        <a href="UROP_Poster_2026_Time_Dependent_LHC.html" target="_blank" rel="noopener noreferrer">Poster</a>
+                        <a href="UROP_Poster_2026_Time_Dependent_LHC.html" target="_blank" rel="noopener noreferrer">Poster</a> &middot;
+                        <a href="https://github.com/powerofjinbo/cathode_time_dependence" target="_blank" rel="noopener noreferrer">Code</a>
                     </p>
                 </li>
             </ul>
@@ -730,7 +742,7 @@
         <section id="publications" class="page-section">
             <h1 class="section-title">Publications</h1>
 
-            <h2 class="subsection-title">Selected Publications &amp; Research Manuscripts</h2>
+            <h2 class="subsection-title">Publications &amp; Preprints</h2>
             <ul class="bib-list">
                 <li class="bib-item">
                     <span class="bib-authors">Max H. Fieg, Patrick J. Fox, <strong>Jinbo Zhang</strong>, Aishik Ghosh, Virat Varada, Daniel Whiteson.</span>
@@ -742,35 +754,18 @@
 
                 <li class="bib-item">
                     <span class="bib-authors"><strong>Jinbo Zhang</strong>, Andre Frankenthal.</span>
-                    <span class="bib-title">Canto: A Graph Neural Network Tracker for Displaced Particles.</span>
-                    <span class="bib-status">In final polishing for submission to Physical Review D.</span>
-                </li>
-
-                <li class="bib-item">
-                    <span class="bib-authors"><strong>Jinbo Zhang</strong>, Bertrand Echenard, David G. Hitlin.</span>
                     <span class="bib-title">
-                        <a href="https://drive.google.com/file/d/1gCfy8p--1o48DN-o7zUUqfAMkZMuFOyg/view?usp=sharing" target="_blank" rel="noopener noreferrer">A Muon Missing-Momentum Experiment.</a>
+                        <a href="https://doi.org/10.5281/zenodo.25145740" target="_blank" rel="noopener noreferrer">Generalizing Graph Neural Network Tracking to Displaced Particles.</a>
                     </span>
-                    <span class="bib-status"><a href="https://drive.google.com/file/d/1gCfy8p--1o48DN-o7zUUqfAMkZMuFOyg/view?usp=sharing" target="_blank" rel="noopener noreferrer">[PDF]</a> LDMX Collaboration internal note; Caltech SURF final report.</span>
+                    <span class="bib-status">Submitted to arXiv (hep-ex), Dec. 2026; preprint at <a href="https://doi.org/10.5281/zenodo.25145740" target="_blank" rel="noopener noreferrer">doi:10.5281/zenodo.25145740</a>. To be submitted to Physical Review D.</span>
                 </li>
 
-                <li class="bib-item">
-                    <span class="bib-authors"><strong>Jinbo Zhang</strong>, Jan Eysermans.</span>
-                    <span class="bib-title">
-                        <a href="https://drive.google.com/file/d/16t_pIqIB8n1sgrCMLP1COLVQ6ccdigjR/view?usp=sharing" target="_blank" rel="noopener noreferrer">Measurement of H &rarr; WW<sup>*</sup> in the qq&#772;&thinsp;&#8467;&nu;&thinsp;qq&#772;&prime; Final State at FCC-ee.</a>
-                    </span>
-                    <span class="bib-status"><a href="https://drive.google.com/file/d/16t_pIqIB8n1sgrCMLP1COLVQ6ccdigjR/view?usp=sharing" target="_blank" rel="noopener noreferrer">[PDF]</a> Manuscript complete; to be released as an FCC-ee note.</span>
-                </li>
-            </ul>
-
-            <h2 class="subsection-title">Other Work</h2>
-            <ul class="bib-list">
                 <li class="bib-item">
                     <span class="bib-authors">Euclid Collaboration: X. Xu, R. Chen, T. Li, A. R. Cooray, &hellip;, <strong>J. Zhang</strong>, et al.</span>
                     <span class="bib-title">
-                        <a href="https://arxiv.org/abs/2604.06648" target="_blank" rel="noopener noreferrer">Euclid Quick Data Release (Q1). AgileLens: A Scalable CNN-Based Pipeline for Strong Gravitational Lens Identification.</a>
+                        <a href="https://doi.org/10.1051/0004-6361/202660307" target="_blank" rel="noopener noreferrer">Euclid Quick Data Release (Q1). XLI. AgileLens: A Scalable CNN-Based Pipeline for Strong Gravitational Lens Identification.</a>
                     </span>
-                    <span class="bib-status"><a href="https://arxiv.org/abs/2604.06648" target="_blank" rel="noopener noreferrer">arXiv:2604.06648</a>.</span>
+                    <span class="bib-status"><a href="https://doi.org/10.1051/0004-6361/202660307" target="_blank" rel="noopener noreferrer">Astron. Astrophys. 712, A207</a> (2026).</span>
                 </li>
 
                 <li class="bib-item">
@@ -787,6 +782,25 @@
                         <a href="https://doi.org/10.1117/12.3091053" target="_blank" rel="noopener noreferrer">Active and Nonlinear Epsilon-Near-Zero Photonics.</a>
                     </span>
                     <span class="bib-status"><a href="https://doi.org/10.1117/12.3091053" target="_blank" rel="noopener noreferrer">Proc. SPIE PC13892</a> (2026).</span>
+                </li>
+            </ul>
+
+            <h2 class="subsection-title">Research Notes</h2>
+            <ul class="bib-list">
+                <li class="bib-item">
+                    <span class="bib-authors"><strong>Jinbo Zhang</strong>, Bertrand Echenard, David G. Hitlin.</span>
+                    <span class="bib-title">
+                        <a href="https://drive.google.com/file/d/1gCfy8p--1o48DN-o7zUUqfAMkZMuFOyg/view?usp=sharing" target="_blank" rel="noopener noreferrer">A Muon Missing-Momentum Experiment.</a>
+                    </span>
+                    <span class="bib-status"><a href="https://drive.google.com/file/d/1gCfy8p--1o48DN-o7zUUqfAMkZMuFOyg/view?usp=sharing" target="_blank" rel="noopener noreferrer">[PDF]</a> LDMX Collaboration internal note; Caltech SURF final report.</span>
+                </li>
+
+                <li class="bib-item">
+                    <span class="bib-authors"><strong>Jinbo Zhang</strong>, Jan Eysermans.</span>
+                    <span class="bib-title">
+                        <a href="https://drive.google.com/file/d/16t_pIqIB8n1sgrCMLP1COLVQ6ccdigjR/view?usp=sharing" target="_blank" rel="noopener noreferrer">Prospects for the Measurement of H &rarr; WW<sup>*</sup> in the qq&#772;&thinsp;&#8467;&nu;&thinsp;qq&#772;&prime; Final State at FCC-ee.</a>
+                    </span>
+                    <span class="bib-status"><a href="https://drive.google.com/file/d/16t_pIqIB8n1sgrCMLP1COLVQ6ccdigjR/view?usp=sharing" target="_blank" rel="noopener noreferrer">[PDF]</a> Manuscript complete; to be released as an FCC-ee note.</span>
                 </li>
             </ul>
 
